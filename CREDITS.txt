@@ -1,4 +1,4 @@
-LocalSub
+SubSok
 Created by Monchawin.
 
 Third-party components retain their own authorship and licenses:
