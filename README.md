@@ -7,13 +7,13 @@
 <p align="center"><strong>Multilingual live subtitles. Offline on Windows.</strong></p>
 <p align="center">Windows x64 · Portable Beta · Local processing after model setup</p>
 
-## 15-second demo
+## 28-second demo
 
 <p align="center">
-  <a href="https://github.com/MonChawin/SubSok/raw/refs/heads/main/docs/SubSok-15s-TH-JA-ES.mp4"><img src="docs/subsok-demo-preview.jpg" width="290" alt="Same video displayed in three horizontal panes, with Thai, Japanese and Spanish subtitles"></a>
+  <a href="https://github.com/MonChawin/SubSok/raw/refs/heads/main/docs/SubSok-28s-TH-JA-ES-v2.mp4"><img src="docs/subsok-demo-preview-28s.jpg" width="290" alt="Same video displayed in three horizontal panes, with Thai, Japanese and Spanish subtitles"></a>
 </p>
 
-[Watch or download the 15-second MP4](https://github.com/MonChawin/SubSok/raw/refs/heads/main/docs/SubSok-15s-TH-JA-ES.mp4). The same English clip plays in all three panels: **Thai** (top), **Japanese** (middle), **Spanish** (bottom). Subtitles show unedited SubSok model output from timed audio replay; the layout is edited for comparison. This is not a browser-capture benchmark.
+[Watch or download the 28-second MP4](https://github.com/MonChawin/SubSok/raw/refs/heads/main/docs/SubSok-28s-TH-JA-ES-v2.mp4). The same English clip plays in all three panels: **Thai** (top), **Japanese** (middle), **Spanish** (bottom). This excerpt asks how many people work at the company (15 permanent employees and 35 freelancers). Each language shows three subtitle cues from unedited SubSok model output. The speakers are cropped from the broadcast, and the last frame holds so viewers can read the final cue. The timing comes from audio replay, not a browser-capture benchmark.
 
 Footage: [VOA Africa / Paul Ndiho](https://www.voaafrica.com/a/technology-report-streaming-live-tv-signals-to-smart-phones/7326316.html), edited excerpt. No endorsement implied.
 
