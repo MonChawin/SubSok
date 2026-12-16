@@ -1,16 +1,18 @@
-# LocalSub
+# SubSok
+
+**Offline live subtitles for Windows.**
 
 Local captions and translated subtitles for Windows x64. Capture a chosen browser tab or Windows application, or convert a local media file to SRT. After the initial model download, inference runs on the computer.
 
 ## Download and start
 1. On this repository's **Releases** page, select the intended tagged beta.
-2. Under **Assets**, download **LocalSub-Windows-x64-Portable.zip**, not the auto-generated **Source code** archive. Verify it against **SHA256SUMS.txt** if downloading via automation.
-3. Extract the whole ZIP and open **Start LocalSub.cmd**. No separate Python or Ollama setup is needed.
+2. Under **Assets**, download **SubSok-Windows-x64-Portable.zip**, not the auto-generated **Source code** archive. Verify it against **SHA256SUMS.txt** if downloading via automation.
+3. Extract the whole ZIP and open **Start SubSok.cmd**. No separate Python or Ollama setup is needed.
 4. In **Models & settings**, select **Lite** and download the selected setup. Plan for roughly 4 GB for initial Lite setup, including the 185 MB portable ZIP, about 3.33 GB of models, and a small runtime. Allow additional space for extraction and download verification.
 5. Try the sample clip. For tab capture, use the in-app **Install extension** guidance. The separate Chromium extension must be loaded by the user in this beta; **Windows audio** and **local file → SRT** do not need it.
 
 ## Quick start in Thai
-เปิด **Releases → Assets** แล้วโหลด **LocalSub-Windows-x64-Portable.zip** แตกทั้งโฟลเดอร์และเปิด **Start LocalSub.cmd** เลือก Lite ในหน้า **โมเดลและตั้งค่า** แล้วลองเล่นคลิปตัวอย่าง
+เปิด **Releases → Assets** แล้วโหลด **SubSok-Windows-x64-Portable.zip** แตกทั้งโฟลเดอร์และเปิด **Start SubSok.cmd** เลือก Lite ในหน้า **โมเดลและตั้งค่า** แล้วลองเล่นคลิปตัวอย่าง
 
 ## Live subtitle timing
 
