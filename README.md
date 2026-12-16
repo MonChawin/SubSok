@@ -7,15 +7,18 @@
 <p align="center"><strong>Multilingual live subtitles. Offline on Windows.</strong></p>
 <p align="center">Windows x64 · Portable Beta · Local processing after model setup</p>
 
-## 28-second demo
+## Live subtitle demos
 
-<p align="center">
-  <a href="https://github.com/MonChawin/SubSok/raw/refs/heads/main/docs/SubSok-28s-TH-JA-ES-v2.mp4"><img src="docs/subsok-demo-preview-28s.jpg" width="290" alt="Same video displayed in three horizontal panes, with Thai, Japanese and Spanish subtitles"></a>
-</p>
+Three separate 26-second clips, each with its own original audio and a different subtitle language.
 
-[Watch or download the 28-second MP4](https://github.com/MonChawin/SubSok/raw/refs/heads/main/docs/SubSok-28s-TH-JA-ES-v2.mp4). The same English clip plays in all three panels: **Thai** (top), **Japanese** (middle), **Spanish** (bottom). This excerpt asks how many people work at the company (15 permanent employees and 35 freelancers). Each language shows three subtitle cues from unedited SubSok model output. The speakers are cropped from the broadcast, and the last frame holds so viewers can read the final cue. The timing comes from audio replay, not a browser-capture benchmark.
+| French audio → Thai subtitles | Syrian Arabic audio → English subtitles | Yunnan Mandarin audio → Japanese subtitles |
+| :---: | :---: | :---: |
+| [![French to Thai demo](docs/demo/french-to-thai.jpg)](https://github.com/MonChawin/SubSok/raw/refs/heads/main/docs/demo/french-to-thai.mp4) | [![Syrian Arabic to English demo](docs/demo/arabic-to-english.jpg)](https://github.com/MonChawin/SubSok/raw/refs/heads/main/docs/demo/arabic-to-english.mp4) | [![Yunnan Mandarin to Japanese demo](docs/demo/mandarin-to-japanese.jpg)](https://github.com/MonChawin/SubSok/raw/refs/heads/main/docs/demo/mandarin-to-japanese.mp4) |
+| [Download MP4](https://github.com/MonChawin/SubSok/raw/refs/heads/main/docs/demo/french-to-thai.mp4) | [Download MP4](https://github.com/MonChawin/SubSok/raw/refs/heads/main/docs/demo/arabic-to-english.mp4) | [Download MP4](https://github.com/MonChawin/SubSok/raw/refs/heads/main/docs/demo/mandarin-to-japanese.mp4) |
 
-Footage: [VOA Africa / Paul Ndiho](https://www.voaafrica.com/a/technology-report-streaming-live-tv-signals-to-smart-phones/7326316.html), edited excerpt. No endorsement implied.
+These are uncorrected Lite-model subtitles. The clips played at normal speed through Windows app-audio capture. The videos display each subtitle when SubSok emitted it; there are no added freeze frames. The source language was selected manually for each clip. Some words are mistranscribed or untranslated, particularly in the dialect samples. Subtitle latency varies. [Footage credits and licenses](docs/demo/credits.md).
+
+**ไทย:** คลิปแยก 3 ตัวอย่าง ได้แก่ ฝรั่งเศส → ไทย, อาหรับซีเรีย → อังกฤษ และจีนยูนนาน → ญี่ปุ่น ใช้เสียงต้นฉบับและซับที่โปรแกรมสร้างจริง ไม่แก้คำที่ถอดผิดหรือหยุดภาพ
 
 ## App screenshots
 
