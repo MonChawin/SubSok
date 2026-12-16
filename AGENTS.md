@@ -1,4 +1,4 @@
-# LocalSub release workflow
+# SubSok release workflow
 
 - Read README.md and INSTALL.md. For end-user downloads, use the exact Windows x64 Portable asset from a pinned release tag, not GitHub's source ZIP.
 - Fetch the SHA256SUMS.txt asset alongside the ZIP and compare the ZIP's SHA-256 before extraction. Download and installation are separate; seek the user's permission before launching an app, downloading multi-GB models, or installing a browser extension when it was not requested.
