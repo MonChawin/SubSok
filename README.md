@@ -50,6 +50,12 @@ Use SubSok to show translated captions from incoming video-call audio. For a bro
 4. In **Models & settings**, select **Lite** and download the selected setup. Plan for roughly 4 GB for initial Lite setup, including the 185 MB portable ZIP, about 3.33 GB of models, and a small runtime. Allow additional space for extraction and download verification.
 5. Try the sample clip. For tab capture, use the in-app **Install extension** guidance. The separate Chromium extension must be loaded by the user in this beta; **Windows audio** and **local file → SRT** do not need it.
 
+## CPU or GPU processing
+
+In **Models & settings → Compute device**, choose **CPU** (default) or **GPU · Vulkan / experimental**. CPU mode runs both Whisper speech recognition and Gemma translation on the CPU. GPU mode can accelerate Gemma on a compatible Vulkan GPU; Whisper still runs on the CPU in this beta. GPU mode does not guarantee faster captions. If it gives no noticeable benefit or does not start on your computer, use CPU mode.
+
+**ไทย:** เลือก CPU หรือ GPU ได้ที่ **โมเดลและตั้งค่า → ประมวลผลด้วย** โหมด GPU (Vulkan) ยังเป็นโหมดทดลองและช่วยเฉพาะขั้นแปลด้วย Gemma ส่วน Whisper ยังถอดเสียงบน CPU ถ้าลองแล้วซับไม่ได้ขึ้นเร็วกว่า ใช้ CPU ต่อได้เลย
+
 ## Quick start in Thai
 เปิด **Releases → Assets** แล้วโหลด **SubSok-Windows-x64-Portable.zip** แตกทั้งโฟลเดอร์และเปิด **Start SubSok.cmd** เลือก Lite ในหน้า **โมเดลและตั้งค่า** แล้วลองเล่นคลิปตัวอย่าง
 
