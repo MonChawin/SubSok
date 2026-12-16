@@ -4,6 +4,12 @@
 
 Local captions and translated subtitles for Windows x64. Capture a chosen browser tab or Windows application, or convert a local media file to SRT. After the initial model download, inference runs on the computer.
 
+## Video calls
+
+Use SubSok to show translated captions from incoming video-call audio. For a browser call, select the meeting tab in **Browser tab** mode. For a desktop meeting app, select that app under **Windows audio**. Captions appear on your screen only, and SubSok does not use your microphone. Windows app-audio capture has been tested; live calls in specific meeting apps have not yet been verified.
+
+**วิดีโอคอล:** ใช้ SubSok ทำซับแปลจากเสียงคู่สนทนาที่เล่นบนเครื่อง เลือกแท็บประชุม หรือเลือกแอปประชุมในโหมด **เสียงเครื่อง Windows** ซับขึ้นบนจอคุณเท่านั้นและไม่ใช้ไมค์ โหมดจับเสียงแอปผ่านการทดสอบแล้ว แต่ยังไม่ได้ทดสอบกับสายประชุมจริงแต่ละแอป
+
 ## Download and start
 1. On this repository's **Releases** page, select the intended tagged beta.
 2. Under **Assets**, download **SubSok-Windows-x64-Portable.zip**, not the auto-generated **Source code** archive. Verify it against **SHA256SUMS.txt** if downloading via automation.
