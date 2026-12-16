@@ -1,0 +1,9 @@
+LocalSub
+Created by Monchawin.
+
+Third-party components retain their own authorship and licenses:
+Faster-Whisper / CTranslate2, Whisper model weights, Gemma, llama.cpp,
+Python, Qt / PySide6, FFmpeg components included with PyAV, SoundCard,
+Noto Sans Thai, and dependencies listed in Dependency-Versions.txt.
+This credit is not a software license or public distribution authorization.
+
