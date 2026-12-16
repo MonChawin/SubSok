@@ -26,6 +26,10 @@ These are uncorrected Lite-model subtitles. The clips played at normal speed thr
 
 ![SubSok Windows audio source and language settings](docs/subsok-windows.png)
 
+**Models & settings**
+
+![SubSok Models and settings page showing installed and downloadable speech and translation models](docs/subsok-model-settings.png)
+
 <details>
 <summary>Subtitle appearance controls</summary>
 
