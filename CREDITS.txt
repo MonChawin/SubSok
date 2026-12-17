@@ -5,5 +5,7 @@ Third-party components retain their own authorship and licenses:
 Faster-Whisper / CTranslate2, Whisper model weights, Gemma, llama.cpp,
 Python, Qt / PySide6, FFmpeg components included with PyAV, SoundCard,
 Noto Sans Thai, and dependencies listed in Dependency-Versions.txt.
+Signal Lab uses ggwave (MIT; notice in signal_lab_assets/) and flag-icons
+(MIT; notice in language_flags/).
 This credit is not a software license or public distribution authorization.
 

@@ -37,6 +37,13 @@ These are uncorrected Lite-model subtitles. The clips played at normal speed thr
 
 </details>
 
+## Signal Lab
+Open **Signal Lab** from the SubSok sidebar. It opens in the same window and keeps the current clip and decoded text when you switch pages. Load a WAV to see its waveform and decode ggwave, or type text to create a ggwave WAV. To translate decoded text offline, select a target language and use the installed Gemma model. Speech audio still uses the main subtitle or file-to-SRT modes.
+
+**Bird mode** makes synthetic chirps from Morse code and decodes matching WAV files. It does not identify or translate real birds. No microphone or cloud service is used by Signal Lab.
+
+**ไทย:** เปิด **Signal Lab** จากเมนูซ้ายในหน้าต่างเดิม ดูกราฟคลื่นเสียงจาก WAV สร้างหรือถอด ggwave แล้วเลือกภาษาแปลด้วย Gemma บนเครื่องได้ โหมดเสียงนกเป็นเสียงสังเคราะห์แทนรหัสมอร์ส ไม่ใช่การแปลเสียงนกจริง
+
 ## Video calls
 
 Use SubSok to show translated captions from incoming video-call audio. For a browser call, select the meeting tab in **Browser tab** mode. For a desktop meeting app, select that app under **Windows audio**. Captions appear on your screen only, and SubSok does not use your microphone. Windows app-audio capture has been tested; live calls in specific meeting apps have not yet been verified.
