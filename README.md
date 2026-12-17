@@ -22,13 +22,19 @@ These are uncorrected Lite-model subtitles. The clips played at normal speed thr
 
 ## App screenshots
 
+These screenshots show the current Windows development build. Linking your own model files and setting a word limit in the dedicated Export SRT screen are not included in the downloadable beta ZIP yet.
+
 **Capture and language settings**
 
 ![SubSok Windows audio source and language settings](docs/subsok-windows.png)
 
 **Models & settings**
 
-![SubSok Models and settings page showing installed and downloadable speech and translation models](docs/subsok-model-settings.png)
+![SubSok model settings with installed models, local-model linking, and model choices](docs/subsok-model-settings.png)
+
+**SRT export**
+
+![SubSok SRT export with language choices and maximum words per subtitle](docs/subsok-srt.png)
 
 <details>
 <summary>Subtitle appearance controls</summary>
