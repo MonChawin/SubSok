@@ -38,6 +38,9 @@ These are uncorrected Lite-model subtitles. The clips played at normal speed thr
 </details>
 
 ## Signal Lab
+
+![SubSok Signal Lab in the main window, showing a WAV waveform, local Thai translation, and synthetic bird Morse controls](docs/subsok-signal-lab.png)
+
 Open **Signal Lab** from the SubSok sidebar. It opens in the same window and keeps the current clip and decoded text when you switch pages. Load a WAV to see its waveform and decode ggwave, or type text to create a ggwave WAV. To translate decoded text offline, select a target language and use the installed Gemma model. Speech audio still uses the main subtitle or file-to-SRT modes.
 
 **Bird mode** makes synthetic chirps from Morse code and decodes matching WAV files. It does not identify or translate real birds. No microphone or cloud service is used by Signal Lab.
