@@ -5,7 +5,7 @@
 <h1 align="center">SubSok</h1>
 
 <p align="center"><strong>Multilingual live subtitles. Offline on Windows.</strong></p>
-<p align="center">Windows x64 · Portable Beta · Local processing after model setup</p>
+<p align="center">Windows x64 · Public Beta · Local processing after setup</p>
 
 ## Live subtitle demos
 
@@ -62,8 +62,8 @@ Use SubSok to show translated captions from incoming video-call audio. For a bro
 ## Download and start
 1. On this repository's **Releases** page, select the intended tagged beta.
 2. Under **Assets**, download **SubSok-Windows-x64-Portable.zip**, not the auto-generated **Source code** archive. Verify it against **SHA256SUMS.txt** if downloading via automation.
-3. Extract the whole ZIP and open **Start SubSok.cmd**. No separate Python or Ollama setup is needed.
-4. In **Models & settings**, select **Lite**, then click the wide **Download models** button at the bottom **once** (see the red box below). It downloads both selected models on a fresh setup: **Whisper Small** for transcription and **Gemma 4 E2B Q4** for translation. If one is already installed, it downloads only what is missing. No need to use the individual Download buttons. Plan for roughly 4 GB for initial Lite setup, including the 185 MB portable ZIP, about 3.33 GB of models, and a small runtime. Allow additional space for extraction and download verification.
+3. Extract the whole ZIP and open **Start SubSok.cmd**. Keep the internet connected on first launch while the launcher downloads Python from python.org and the required packages from PyPI. No manual Python or Ollama setup is needed.
+4. In **Models & settings**, select **Lite**, then click the wide **Download models** button at the bottom **once** (see the red box below). It downloads both selected models on a fresh setup: **Whisper Small** for transcription and **Gemma 4 E2B Q4** for translation. If one is already installed, it downloads only what is missing. No need to use the individual Download buttons. Plan for roughly 4 GB for initial Lite setup, including about 3.33 GB of models and the downloaded runtime. Allow additional space for extraction and download verification.
 5. Try the sample clip. For tab capture, use the in-app **Install extension** guidance. The separate Chromium extension must be loaded by the user in this beta; **Windows audio** and **local file → SRT** do not need it.
 
 ## CPU or GPU processing
@@ -75,7 +75,7 @@ In **Models & settings → Compute device**, choose **CPU** (default) or **GPU �
 ![Models & settings: the red box marks the single Download models button at the bottom](docs/subsok-download-models.png)
 
 ## Quick start in Thai
-เปิด **Releases → Assets** แล้วโหลด **SubSok-Windows-x64-Portable.zip** แตกทั้งโฟลเดอร์และเปิด **Start SubSok.cmd** ตอนเปิดครั้งแรก ให้เลือก **Lite** ในหน้า **โมเดลและตั้งค่า** แล้วกดปุ่ม **ดาวน์โหลดโมเดล (Download models)** แถบยาวด้านล่างที่ตีกรอบแดง **ครั้งเดียว** เพื่อโหลดทั้งโมเดลถอดเสียงและโมเดลแปลภาษา ไม่ต้องกดแยกทีละตัว พอโหลดเสร็จค่อยลองเล่นคลิปตัวอย่าง
+เปิด **Releases → Assets** แล้วโหลด **SubSok-Windows-x64-Portable.zip** แตกทั้งโฟลเดอร์และเปิด **Start SubSok.cmd** ครั้งแรกให้ต่ออินเทอร์เน็ตไว้เพื่อดาวน์โหลดส่วนประกอบของโปรแกรมให้เสร็จ จากนั้นเลือก **Lite** ในหน้า **โมเดลและตั้งค่า** แล้วกดปุ่ม **ดาวน์โหลดโมเดล (Download models)** แถบยาวด้านล่างที่ตีกรอบแดง **ครั้งเดียว** เพื่อโหลดทั้งโมเดลถอดเสียงและโมเดลแปลภาษา ไม่ต้องกดแยกทีละตัว พอโหลดเสร็จค่อยลองเล่นคลิปตัวอย่าง
 
 ## Live subtitle timing
 
@@ -85,8 +85,8 @@ Live subtitles may appear about one spoken sentence behind; the delay varies wit
 
 ## What has been checked
 - Windows 11 x64 on the developer machine: Lite on CPU, Japanese and English speech to Thai captions, Windows per-process audio, and SRT output.
-- This isn't a universal minimum-spec claim. a clean-user install and browser onboarding for the public beta are release gates.
+- The updated launcher was tested on a second Windows 11 machine: first-run runtime setup, Japanese and English sample audio to Thai, and SRT export. These are tested pairs, not the full language list.
 - The portable app is unsigned. Do not turn off Windows security if a download is flagged.
 
-See [the demo plan](DEMO-PLAN.md), **INSTALL.md**, **PRIVACY.md**, **CHANGELOG.md** and **CREDITS.txt**. Public release requires an approved software license and review of bundled third-party distribution obligations.
+See [the demo plan](DEMO-PLAN.md), **INSTALL.md**, **PRIVACY.md**, **CHANGELOG.md** and **CREDITS.txt**. The public beta ZIP does not bundle Python, Qt/PySide6, PyAV/FFmpeg or the model weights. The public beta is available to download, run and test; third-party assets retain their respective licenses.
 
